@@ -1,6 +1,6 @@
 {
     "filename": "strings.xlsx.xlf",
-    "creationTime": 1794737450828,
+    "creationTime": 1794914696287,
     "files": [
         {
             "xl\/sharedStrings.xml": [
@@ -2917,10 +2917,12 @@
                 ],
                 [
                     "形状自适应换行",
-                    "",
+                    "Shape-aware wrapping",
                     "形状自适应换行",
                     "xl\/sharedStrings.xml",
                     {
+                        "creator": "xulih",
+                        "createdTime": 1794914733563,
                         "id": "P147242AB-tu277"
                     }
                 ],

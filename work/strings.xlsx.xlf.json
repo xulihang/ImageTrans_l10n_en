@@ -1,6 +1,6 @@
 {
     "filename": "strings.xlsx.xlf",
-    "creationTime": 1797682338570,
+    "creationTime": 1797687565339,
     "files": [
         {
             "xl\/sharedStrings.xml": [
@@ -17207,6 +17207,18 @@
                     }
                 ],
                 [
+                    "根据气泡掩膜调整译文区域大小",
+                    "Fit target areas according to balloon mask",
+                    "根据气泡掩膜调整译文区域大小",
+                    "xl\/sharedStrings.xml",
+                    {
+                        "note": "",
+                        "creator": "xulih",
+                        "createdTime": 1797687582779,
+                        "id": "P147242AB-tu1582"
+                    }
+                ],
+                [
                     "请输入一个名字：",
                     "Please enter a name:",
                     "请输入一个名字：",
@@ -17214,7 +17226,7 @@
                     {
                         "creator": "xulihang",
                         "createdTime": 1729844729930,
-                        "id": "P147242AB-tu1582"
+                        "id": "P147242AB-tu1583"
                     }
                 ],
                 [
@@ -17225,7 +17237,7 @@
                     {
                         "creator": "xulihang",
                         "createdTime": 1732448813297,
-                        "id": "P147242AB-tu1583"
+                        "id": "P147242AB-tu1584"
                     }
                 ],
                 [
@@ -17236,7 +17248,7 @@
                     {
                         "creator": "xulihang",
                         "createdTime": 1730634224005,
-                        "id": "P147242AB-tu1584"
+                        "id": "P147242AB-tu1585"
                     }
                 ]
             ]
